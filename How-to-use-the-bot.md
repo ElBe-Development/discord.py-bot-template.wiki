@@ -7,4 +7,4 @@
 Your bot should be online then. If it's not, just ask me.
 
 ## Run on replit
-The bot will be portet to replit later.
+The bot will be ported to replit later.
