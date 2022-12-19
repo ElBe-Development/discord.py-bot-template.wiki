@@ -8,7 +8,4 @@
 You should already have the discord bot on your server. It needs administrator and command permissions.
 
 ## Replit (OUTDATED)
-### :warning: The Replit port is outdated and won't be updated until further notice.
-1. Download the code from the releases tab and upload it to replit.
-2. Fill out the `config.json` file and add the `token` and `appliction_id` secret.
-3. Execute the `main.py` file.
+### :warning: The Replit port is outdated and was deleted for now.
